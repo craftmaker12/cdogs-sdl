@@ -6,6 +6,9 @@ on:
 jobs:
   apk:
     runs-on: ubuntu-latest
+    # Needed to create the release that holds the APK
+    permissions:
+      contents: write
     env:
       CDOGS_ROOT: ${{ github.workspace }}
       CDOGS_DEPS: ${{ github.workspace }}/android/out/deps
